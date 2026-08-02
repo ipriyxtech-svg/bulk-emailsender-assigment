@@ -1,7 +1,26 @@
 # 🚀 Bulk Email Sender - SvelteKit & Hono Platform
 
 A modern, high-performance, web-based **Bulk Email Sender** application built with a **SvelteKit 2.0 frontend** and a **Hono backend**.
+<div align="center">
 
+# 📧 Bulk Email Sender Platform
+
+### Enterprise Email Campaign Management System
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&color=00F7FF&center=true&vCenter=true&width=950&lines=Bulk+Email+Sender+Platform;SvelteKit+2+%2B+Hono;Enterprise+Email+Campaign+Manager;SMTP+Automation+Platform;Assignment+Migration+Completed;Built+by+Priyanshu+Rai"/>
+
+<br>
+
+<img src="https://img.shields.io/github/stars/ipriyxtech-svg/bulk-emailsender-assigment?style=for-the-badge"/>
+<img src="https://img.shields.io/github/forks/ipriyxtech-svg/bulk-emailsender-assigment?style=for-the-badge"/>
+<img src="https://img.shields.io/github/last-commit/ipriyxtech-svg/bulk-emailsender-assigment?style=for-the-badge"/>
+<img src="https://img.shields.io/github/license/ipriyxtech-svg/bulk-emailsender-assigment?style=for-the-badge"/>
+
+<br><br>
+
+<img src="https://skillicons.dev/icons?i=svelte,typescript,nodejs,sqlite,tailwind,docker,git,github,vscode"/>
+
+</div>
 ---
 
 ## ✅ Assignment Migration & Completion Summary
